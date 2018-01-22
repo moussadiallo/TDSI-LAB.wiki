@@ -4,5 +4,5 @@ Welcome to the TDSI-LAB wiki!
 Cet espace nous permet d'échanger sur les technologies liés au développement web et mobile
 test
 ![](https://andando.slack.com/files/U6W7GR9GF/F8XB7J8KY/playingboy.png)
-![](TDSI-LAB/images/ionicstart.PNG)
+![](images/ionicstart.PNG)
 
